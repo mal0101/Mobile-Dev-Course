@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#0E1747"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <Button
+        android:id="@+id/btn9List"
+        android:layout_width="250dp"
+        android:layout_height="80dp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#0E1747"
+        android:text="List"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btn9Grid"
+        android:layout_width="254dp"
+        android:layout_height="78dp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#0E1747"
+        android:text="Grid"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btn9Spinner"
+        android:layout_width="254dp"
+        android:layout_height="79dp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#0E1747"
+        android:text="Spinner"
+        android:textSize="20sp" />
+
+    <Button
+        android:id="@+id/btn9RecyclerView"
+        android:layout_width="254dp"
+        android:layout_height="79dp"
+        android:layout_margin="10dp"
+        android:backgroundTint="#0E1747"
+        android:text="RecyclerView"
+        android:textSize="20sp" />
+
+</LinearLayout>

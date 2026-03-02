@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity5">
+
+    <TextView
+        android:id="@+id/txt15"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="59dp"
+        android:layout_marginTop="146dp"
+        android:layout_marginEnd="60dp"
+        android:layout_marginBottom="30dp"
+        android:text="Variable 1"
+        app:layout_constraintBottom_toTopOf="@+id/txt25"
+        app:layout_constraintEnd_toStartOf="@+id/t15"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txt25"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="55dp"
+        android:layout_marginEnd="64dp"
+        android:layout_marginBottom="204dp"
+        android:text="Variable 2"
+        app:layout_constraintBottom_toTopOf="@+id/btnsum"
+        app:layout_constraintEnd_toStartOf="@+id/t25"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txt15" />
+
+    <TextView
+        android:id="@+id/txt35"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="17dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="91dp"
+        android:text="Résultat"
+        app:layout_constraintBottom_toTopOf="@+id/btn25"
+        app:layout_constraintEnd_toStartOf="@+id/btn55"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/btn45"
+        app:layout_constraintTop_toBottomOf="@+id/t15" />
+
+    <EditText
+        android:id="@+id/t15"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="146dp"
+        android:layout_marginEnd="57dp"
+        android:layout_marginBottom="135dp"
+        android:ems="10"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/txt35"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/txt15"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/t25"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="127dp"
+        android:layout_marginBottom="227dp"
+        android:ems="10"
+        android:inputType="text"
+        app:layout_constraintBottom_toTopOf="@+id/btn55"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/txt25"
+        app:layout_constraintTop_toBottomOf="@+id/t15" />
+
+    <TextView
+        android:id="@+id/t35"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="358dp"
+        android:layout_marginBottom="42dp"
+        android:text=" "
+        app:layout_constraintBottom_toTopOf="@+id/btn25"
+        app:layout_constraintEnd_toStartOf="@+id/txt35"
+        app:layout_constraintStart_toStartOf="@+id/txt35"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/btnsum"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="70dp"
+        android:layout_marginEnd="14dp"
+        android:layout_marginBottom="30dp"
+        android:text="+"
+        app:layout_constraintBottom_toTopOf="@+id/btn35"
+        app:layout_constraintEnd_toStartOf="@+id/btn45"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txt25" />
+
+    <Button
+        android:id="@+id/btn25"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginStart="10dp"
+        android:layout_marginEnd="3dp"
+        android:layout_marginBottom="256dp"
+        android:text="-"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/btn45"
+        app:layout_constraintStart_toEndOf="@+id/btnsum"
+        app:layout_constraintTop_toBottomOf="@+id/t35" />
+
+    <Button
+        android:id="@+id/btn35"
+        android:layout_width="96dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="70dp"
+        android:layout_marginEnd="70dp"
+        android:layout_marginBottom="179dp"
+        android:text="/"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/btn25"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/btnsum" />
+
+    <Button
+        android:id="@+id/btn45"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="26dp"
+        android:layout_marginBottom="179dp"
+        android:text="*"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toStartOf="@+id/btn55"
+        app:layout_constraintStart_toEndOf="@+id/btnsum"
+        app:layout_constraintTop_toBottomOf="@+id/btn25"
+        app:layout_constraintVertical_bias="1.0" />
+
+    <Button
+        android:id="@+id/btn55"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="202dp"
+        android:text="CLS"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/btn45"
+        app:layout_constraintTop_toBottomOf="@+id/t25" />
+</androidx.constraintlayout.widget.ConstraintLayout>
